@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "nb_log_error"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "79ab2754-370e-b3dd-46f1-8f1e660f50db"
+  }
+}

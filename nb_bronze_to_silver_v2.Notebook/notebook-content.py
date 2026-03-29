@@ -148,3 +148,20 @@ display(spark.table("silver_iss_location"))
 # META   "language": "python",
 # META   "language_group": "synapse_pyspark"
 # META }
+
+# CELL ********************
+
+import notebookutils
+for lh in notebookutils.lakehouse.list():
+    print(f"Name: {lh.displayName}")
+    print(f"ID:   {lh.id}")
+    print(f"Workspace ID: {lh.workspaceId}")
+    print("---")
+
+
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }
