@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Warehouse",
+    "displayName": "capstone_warehouse"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "8e3bc29d-1b6a-870e-442b-986d9f362fde"
+  }
+}
